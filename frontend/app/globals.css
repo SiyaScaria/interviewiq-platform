@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global dark mode background */
+html {
+  background-color: #020617; /* slate-950 */
+  color: #f1f5f9; /* slate-100 */
+  font-family: "Inter", Helvetica, Arial, sans-serif;
+}
+
+/* Smooth fade‑in for page sections */
+.fade-in {
+  animation: fadeIn 0.6s ease-out forwards;
+}
